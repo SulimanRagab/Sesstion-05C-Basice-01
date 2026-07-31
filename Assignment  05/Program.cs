@@ -1,11 +1,12 @@
 ﻿using Assignment__05;
+using Microsoft.VisualBasic;
 using System.Drawing;
 
 #region Q01
 //Requirements
 // Add a private string password = "secret"; field to a Book class. Try to print it from Main
 //(outside the class). What happens, and why?
-Book book = new Book();
+//Book book = new Book();
 
 //Console.WriteLine(book.password);
 //مينفعش book.password تطبع لان  هيا private ف class Book  ولأن private بتمنع اي محاوله للوصول لها من خارج الكلاس ف مينفعش تطبع ف Main() 
@@ -64,4 +65,21 @@ Book book = new Book();
 //string genreText = "Science";
 //Genre genreEnum = Enum.Parse<Genre>(genreText);
 //Console.WriteLine(genreEnum);
+#endregion
+
+#region Q09
+////Requirements
+//Given string genreText = "Mystery"; (not a valid Genre value), use Enum.TryParse() to
+//attempt the conversion.Print "Unknown genre" if it fails.
+//string genreText = "Mystery";
+//bool isparsed = Enum.TryParse<Genre>(genreText,out Genre genreEnum);
+//if (!isparsed || !Enum.IsDefined(genreEnum))
+//{
+//    Console.WriteLine("Unknown genre");
+//}
+//else
+//{
+//    Console.WriteLine(genreEnum);
+//}
+// استخدمت Enum.IsDefined() هنا علشان لو المستخدم دخل رقم مش موجود 
 #endregion
