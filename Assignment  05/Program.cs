@@ -5,6 +5,7 @@
 // Add a private string password = "secret"; field to a Book class. Try to print it from Main
 //(outside the class). What happens, and why?
 Book book = new Book();
+
 //Console.WriteLine(book.password);
 //مينفعش book.password تطبع لان  هيا private ف class Book  ولأن private بتمنع اي محاوله للوصول لها من خارج الكلاس ف مينفعش تطبع ف Main() 
 #endregion
@@ -41,9 +42,16 @@ Book book = new Book();
 #endregion
 
 #region Q06
-//Requirements
-//Given int genreNumber = 1;, cast it into a Genre value and print the result.
+////Requirements
+////Given int genreNumber = 1;, cast it into a Genre value and print the result.
 //int genreNumber = 1;
 //Genre genre = (Genre)genreNumber;
-//Console.WriteLine(genre); // NonFiction 
+////Console.WriteLine(genre); // NonFiction 
+#endregion
+
+#region Q07
+////Requirements
+////Given Genre genre = Genre.Fiction;, convert it into a string using ToString() and print it.
+//string EnumToString = Genre.Fiction.ToString();
+//Console.WriteLine(EnumToString);
 #endregion
