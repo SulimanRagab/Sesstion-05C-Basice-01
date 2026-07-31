@@ -4,7 +4,7 @@
 //Requirements
 // Add a private string password = "secret"; field to a Book class. Try to print it from Main
 //(outside the class). What happens, and why?
-//Book book = new Book();
+Book book = new Book();
 
 //Console.WriteLine(book.password);
 //مينفعش book.password تطبع لان  هيا private ف class Book  ولأن private بتمنع اي محاوله للوصول لها من خارج الكلاس ف مينفعش تطبع ف Main() 
@@ -22,4 +22,11 @@
 //Add a public string Title; field to Book. Set it and print it from Main
 //book.Title = "C# Basics";
 //Console.WriteLine(book.Title);
+#endregion
+#region Q04
+//Requirements
+//Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property to Book,
+//assign it Genre.Science, and print it
+//book.Genre = Genre.Science;
+//Console.WriteLine(book.Genre);
 #endregion
