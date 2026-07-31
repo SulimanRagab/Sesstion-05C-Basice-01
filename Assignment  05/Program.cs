@@ -1,4 +1,5 @@
 ﻿using Assignment__05;
+using System.Drawing;
 
 #region Q01
 //Requirements
@@ -54,4 +55,13 @@ Book book = new Book();
 ////Given Genre genre = Genre.Fiction;, convert it into a string using ToString() and print it.
 //string EnumToString = Genre.Fiction.ToString();
 //Console.WriteLine(EnumToString);
+#endregion
+
+#region Q08
+////Requirements
+//Given string genreText = "Science";, convert it into a Genre value using Enum.Parse() and
+//print the result.
+//string genreText = "Science";
+//Genre genreEnum = Enum.Parse<Genre>(genreText);
+//Console.WriteLine(genreEnum);
 #endregion
