@@ -23,10 +23,20 @@ Book book = new Book();
 //book.Title = "C# Basics";
 //Console.WriteLine(book.Title);
 #endregion
+
 #region Q04
 //Requirements
 //Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property to Book,
 //assign it Genre.Science, and print it
 //book.Genre = Genre.Science;
 //Console.WriteLine(book.Genre);
+#endregion
+
+#region Q05
+//Requirements
+//Using the Genre enum above, print the underlying int value of
+//Genre.Fiction, Genre.NonFiction, and Genre.Science by casting each to int.
+//Console.WriteLine((int)Genre.Fiction);
+//Console.WriteLine((int)Genre.NonFiction);
+//Console.WriteLine((int)Genre.Science);
 #endregion
