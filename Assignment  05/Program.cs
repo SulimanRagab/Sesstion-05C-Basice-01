@@ -4,7 +4,15 @@
 //Requirements
 // Add a private string password = "secret"; field to a Book class. Try to print it from Main
 //(outside the class). What happens, and why?
-//Book book = new Book();
+Book book = new Book();
+
 //Console.WriteLine(book.password);
-// مينفعش book.password تطبع لان  هيا private ف class Book  ولأن private بتمنع اي محاوله للوصول لها من خارج الكلاس ف مينفعش تطبع ف Main() 
+//مينفعش book.password تطبع لان  هيا private ف class Book  ولأن private بتمنع اي محاوله للوصول لها من خارج الكلاس ف مينفعش تطبع ف Main() 
+#endregion
+
+#region Q02
+//Requirements
+//Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile?Why
+//Console.WriteLine(book.copiesInStock);
+// ايوه يتم طباعة book.copiesInStock ف ال Main()  عادي لأن internal يقدر اي جزء ف نفس  المشروع يوصله  زي ف مشروعي اي ملف  جوا Assignment05 يقدر يوصل لل internal بخلاف لو عملت Class Librry ال Class Librry مش هيقدر يوصل لل internal الموجوده ف مشروع اللي اسمه "Assignment 05" 
 #endregion
